@@ -62,7 +62,7 @@ establish causation.
 
 - `books_project.ipynb`: main analysis and references.
 - `requirements.txt`: versions of the analysis libraries.
-- `self_assessment.md`: assessment against the course criteria.
+  
 - `data/raw/`: original data and pilot inputs.
 - `data/raw/openlibrary_batches/`: cached main API responses.
 - `data/manual/`: documented matching decisions.
