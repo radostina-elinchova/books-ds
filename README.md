@@ -120,8 +120,6 @@ The analysis uses the supplied inputs without new API requests.
 - [Open Library](https://openlibrary.org/)
 - [Open Library Search API](https://openlibrary.org/dev/docs/api/search)
 
-Full references, course resources and AI-assistance disclosures
-are included in the notebook.
 
 Matching decisions and supporting evidence are retained in
 `data/manual/openlibrary_match_decisions.csv`.
